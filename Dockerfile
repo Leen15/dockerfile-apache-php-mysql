@@ -4,7 +4,7 @@ FROM leen15/apache-php:php74
 LABEL maintainer "luca@smartdomotik.com"
 
 # Mysql packages
-RUN apt update -q && apt install -yqq --force-yes \
+RUN apt-get update -q && apt-get install -yqq \
     php7.4-mysql
 
 # Start apache
